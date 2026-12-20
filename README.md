@@ -22,3 +22,7 @@ Plugin AML untuk mengontrol NPC terdekat melalui tombol **LAUNCH** di layar.
 
 ## Cara Pasang
 Copy file `.so` ke folder mods AML kamu.
+
+
+## report bug
+versi ini masih banyak bug, staytune untuk update
